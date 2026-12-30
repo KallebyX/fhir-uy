@@ -1,0 +1,1 @@
+{"description":"Perfiles FHIR R4 borrador (comunidad, no oficial) para dato clínico puntual en Uruguay: alergias, medicación y diagnósticos. Solo datos sintéticos.","engines":{"node":">=20"},"name":"fhir-uy-comunidad","private":true,"scripts":{"test":"node --test","validate":"node src/validate.mjs examples/*.json"},"type":"module","version":"0.1.0"}

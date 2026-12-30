@@ -1,0 +1,43 @@
+{
+  "resourceType": "MedicationStatement",
+  "id": "medicacion-sintetica-001",
+  "meta": {
+    "profile": [
+      "https://example.org/fhir-uy/StructureDefinition/uy-medicationstatement"
+    ],
+    "tag": [
+      {
+        "system": "https://example.org/fhir-uy",
+        "code": "synthetic",
+        "display": "Dato sintético"
+      }
+    ]
+  },
+  "status": "active",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "372658009",
+        "display": "Enalapril 10 mg (sintético)"
+      }
+    ],
+    "text": "Enalapril 10 mg (sintético)"
+  },
+  "subject": {
+    "reference": "Patient/paciente-sintetico-uy-001"
+  },
+  "effectiveDateTime": "2026-12-01T10:00:00-03:00",
+  "dosage": [
+    {
+      "text": "1 comprimido cada 12 horas (sintético)",
+      "timing": {
+        "repeat": {
+          "frequency": 2,
+          "period": 1,
+          "periodUnit": "d"
+        }
+      }
+    }
+  ]
+}

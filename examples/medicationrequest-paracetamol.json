@@ -1,0 +1,37 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "prescripcion-sintetica-001",
+  "meta": {
+    "profile": [
+      "https://example.org/fhir-uy/StructureDefinition/uy-medicationrequest"
+    ],
+    "tag": [
+      {
+        "system": "https://example.org/fhir-uy",
+        "code": "synthetic",
+        "display": "Dato sintético"
+      }
+    ]
+  },
+  "status": "active",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "387517004",
+        "display": "Paracetamol 500 mg (sintético)"
+      }
+    ],
+    "text": "Paracetamol 500 mg (sintético)"
+  },
+  "subject": {
+    "reference": "Patient/paciente-sintetico-uy-001"
+  },
+  "authoredOn": "2026-12-01T10:00:00-03:00",
+  "dosageInstruction": [
+    {
+      "text": "1 comprimido cada 8 horas si dolor (sintético)"
+    }
+  ]
+}

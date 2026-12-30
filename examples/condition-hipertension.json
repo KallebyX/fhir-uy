@@ -1,0 +1,68 @@
+{
+  "resourceType": "Condition",
+  "id": "condicion-sintetica-001",
+  "meta": {
+    "profile": [
+      "https://example.org/fhir-uy/StructureDefinition/uy-condition"
+    ],
+    "tag": [
+      {
+        "system": "https://example.org/fhir-uy",
+        "code": "synthetic",
+        "display": "Dato sintético"
+      }
+    ]
+  },
+  "clinicalStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+        "code": "active",
+        "display": "Activo"
+      }
+    ],
+    "text": "Activo"
+  },
+  "verificationStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+        "code": "confirmed",
+        "display": "Confirmado"
+      }
+    ],
+    "text": "Confirmado"
+  },
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problema"
+        }
+      ],
+      "text": "Problema"
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://hl7.org/fhir/sid/icd-10",
+        "code": "I10",
+        "display": "Hipertensión esencial (sintético)"
+      },
+      {
+        "system": "http://snomed.info/sct",
+        "code": "38341003",
+        "display": "Hipertensión arterial (sintético)"
+      }
+    ],
+    "text": "Hipertensión arterial (sintético)"
+  },
+  "subject": {
+    "reference": "Patient/paciente-sintetico-uy-001"
+  },
+  "onsetDateTime": "2025-06-01T00:00:00-03:00",
+  "recordedDate": "2026-12-01T10:00:00-03:00"
+}
